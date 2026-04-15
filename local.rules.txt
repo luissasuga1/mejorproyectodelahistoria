@@ -1,0 +1,1 @@
+alert tcp any any -> any 3306 (msg:"ATAQUE DETECTADO: Acceso a MySQL"; sid:1000001; rev:1;)
